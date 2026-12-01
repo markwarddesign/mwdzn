@@ -1,5 +1,5 @@
 import React from 'react';
-import { FiArrowLeft, FiShield, FiAlertTriangle, FiCheckCircle, FiExternalLink } from 'react-icons/fi';
+import { FiArrowLeft, FiShield, FiAlertTriangle, FiCheckCircle } from 'react-icons/fi';
 import { SiLaravel, SiPhp } from 'react-icons/si';
 import { Link } from 'react-router-dom';
 
@@ -39,7 +39,7 @@ const LaravelRBAC = () => {
               But in the agricultural tech space, reality is rarely that simple.
             </p>
             <p>
-              While building <strong className="text-blue-300">CropAide</strong>, a field management platform, I encountered a permission structure that broke the standard mold. We have <strong className="text-green-300">Growers</strong> (who own the land) and <strong className="text-yellow-300">Advisors</strong> (consultants who manage multiple Growers).
+              While building an agricultural field management platform, I encountered a permission structure that broke the standard mold. We have <strong className="text-green-300">Growers</strong> (who own the land) and <strong className="text-yellow-300">Advisors</strong> (consultants who manage multiple Growers).
             </p>
 
             {/* Challenge callout */}
@@ -199,32 +199,8 @@ const LaravelRBAC = () => {
               Building for the "Happy Path" is easy. Building for complex, real-world hierarchies requires foresight.
             </p>
             <p>
-              By leveraging Laravel's Policy system, we ensured that CropAide is <strong className="text-white">secure by default</strong>. We didn't just write code that works; we built an architecture that protects our users' data integrity as the application scales from ten users to ten thousand.
+              By leveraging Laravel's Policy system, we ensured that the platform is <strong className="text-white">secure by default</strong>. We didn't just write code that works; we built an architecture that protects our users' data integrity as the application scales from ten users to ten thousand.
             </p>
-
-            {/* CTA block */}
-            <div className="not-prose mt-12 bg-gray-900 border border-blue-800/50 rounded-xl p-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
-              <div>
-                <p className="text-sm font-semibold text-blue-400 uppercase tracking-widest mb-1">See it in action</p>
-                <p className="text-gray-300 text-sm">Read the full CropAide architecture case study, or visit the live platform.</p>
-              </div>
-              <div className="flex flex-wrap gap-3 flex-shrink-0">
-                <Link
-                  to="/case-studies/cropaide"
-                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm transition-all hover:-translate-y-0.5 shadow"
-                >
-                  Read Case Study
-                </Link>
-                <a
-                  href="https://cropaide.com/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full border border-blue-600 text-blue-400 hover:bg-blue-600 hover:text-white font-bold text-sm transition-all hover:-translate-y-0.5"
-                >
-                  Visit Live Site <FiExternalLink size={14} />
-                </a>
-              </div>
-            </div>
 
           </div>
 

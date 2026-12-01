@@ -186,15 +186,6 @@ export const profile = {
         Built for multi-dealer tenancy at scale; live across 5 dealerships at 99.9% uptime.`,
     },
     {
-      company: 'CropAide',
-      role: 'CTO & Principal Developer',
-      dates: '2023 – Present',
-      summary: `Co-founded and architected a multi-tenant agricultural SaaS platform from zero
-        to production. Laravel 11, PHP 8.2, MySQL, Cloudflare Images/Stream, Stripe Cashier.
-        Implemented row-level Policy-based authorization to handle complex Grower/Advisor/Dealer
-        permission hierarchies. Currently in public beta at cropaide.com.`,
-    },
-    {
       company: 'Empowered Education',
       role: 'Web Strategy Lead & Senior Full Stack Developer',
       dates: 'Sept 2018 – Aug 2022',
@@ -265,14 +256,6 @@ export const profile = {
       stack: 'Next.js, React, GraphQL, Algolia, Salesforce, headless WordPress backend',
       role: 'Technical Architect & Dev Lead',
       highlights: 'Led a team of up to 7 engineers. 200+ Storybook components. Full CI/CD with branch previews. Multilingual (EN + ES). ADA compliant. Launched Sept 2025.',
-    },
-    {
-      name: 'CropAide',
-      url: 'https://cropaide.com',
-      caseStudy: '/case-studies/cropaide',
-      stack: 'Laravel 11, PHP 8.2, MySQL, Cloudflare, Stripe',
-      role: 'CTO & Principal Developer',
-      highlights: '100% tenant isolation, decoupled media, Stripe subscriptions, GPS field tracking, public beta.',
     },
     {
       name: 'Dealer Transparency MILES',

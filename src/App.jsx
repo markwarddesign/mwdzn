@@ -389,7 +389,7 @@ const Hero = () => {
           </h1>
           <p className="mt-6 text-[clamp(1.125rem,1.5vw,1.375rem)] leading-[1.5] text-ink-soft measure">
             I'm a Technical Engagement Lead at <a href="https://elevate-digital.com" target="_blank" rel="noreferrer" className="prose-link">Elevate Digital</a>,
-            where I run the Primo Brands web properties, and I co-founded three SaaS products (CropAide, MILES, ProjectAire). Fifteen years of
+            where I run the Primo Brands web properties, and I co-founded two SaaS products (MILES, ProjectAire). Fifteen years of
             production work — Laravel, React, Next.js — and a clear sense of what matters and what's just noise.
           </p>
         </Reveal>
@@ -426,7 +426,7 @@ const Hero = () => {
 
 const PROOF = [
   { k: '15+',  v: 'years shipping production' },
-  { k: '3',    v: 'SaaS products co-founded' },
+  { k: '2',    v: 'SaaS products co-founded' },
   { k: '7',    v: 'eng-team headcount, peak' },
   { k: '200+', v: 'Storybook components shipped' },
 ];
@@ -477,18 +477,6 @@ const WORK = [
     study: '/case-studies/miles',
     body: 'A real-time offer engine for automotive dealers, replacing the process of phoning a manager to confirm a number. WebSocket sync on Laravel Reverb, penny-accurate financial calculations using the Strategy pattern, third-party API integrations that keep inventory honest.',
     tags: ['Laravel 12', 'React 18', 'TypeScript', 'Reverb', 'Zustand', 'MySQL'],
-  },
-  {
-    id: 'cropaide',
-    name: 'CropAide',
-    mark: 'CA',
-    role: 'CTO & Principal Developer',
-    date: 'Public beta',
-    metric: { k: '3', v: 'tenant role hierarchies' },
-    live: 'https://cropaide.com',
-    study: '/case-studies/cropaide',
-    body: 'A multi-tenant agricultural platform where growers, advisors, and dealers share data through a row-level authorization model I built from scratch when none of the off-the-shelf options modeled the hierarchy correctly. Schema, billing, infrastructure — solo, over evenings and weekends.',
-    tags: ['Laravel 11', 'PHP 8.2', 'MySQL', 'Cloudflare R2', 'Stripe'],
   },
   {
     id: 'aire',
@@ -606,7 +594,7 @@ const POSTS = [
   { cat: 'Real-time',    title: 'Putting Apryse WebViewer in Front of Construction Drawings',              excerpt: 'Multi-user PDF annotation over Reverb broadcasting, XFDF on the wire, three weeks of license-key plumbing and read-only mode gotchas.', href: '/thoughts/apryse-webviewer' },
   { cat: 'Real-time',    title: 'Building Realtime Chat into a Laravel + React App',                      excerpt: 'Channels, broadcasts, presence, and the reconnect path that always gets you bitten if you don\'t plan for it.', href: '/thoughts/realtime-chat-laravel' },
   { cat: 'Architecture', title: 'Headless vs. Monolithic: Choosing the Right Tool for the Job',           excerpt: 'Where the headless-WordPress argument actually pays off, and where it costs you more than it saves. A field-tested take from production rebuilds.', href: '/thoughts/headless-vs-monolithic' },
-  { cat: 'Architecture', title: 'Escaping RBAC Hell: Multi-Tenant Hierarchies in Laravel',                 excerpt: 'Policy-based authorization across Grower / Advisor / Dealer roles in CropAide — what off-the-shelf packages miss, and how I modeled it from scratch.', href: '/thoughts/laravel-rbac' },
+  { cat: 'Architecture', title: 'Escaping RBAC Hell: Multi-Tenant Hierarchies in Laravel',                 excerpt: 'Policy-based authorization across Grower / Advisor / Dealer roles in an agtech platform — what off-the-shelf packages miss, and how I modeled it from scratch.', href: '/thoughts/laravel-rbac' },
   { cat: 'Architecture', title: 'One Package, Two Runtimes: React Components Between Next.js and Gutenberg', excerpt: 'How we bundled a shared React component library with Rollup so the live Next.js site and the WordPress CMS editor render the same blocks.', href: '/thoughts/rollup-gutenberg-components' },
   { cat: 'Architecture', title: 'Headless WordPress at Scale with WP Engine, Faust.js, and Atlas',         excerpt: 'When WPE\'s managed headless stack is worth it, when it isn\'t, and what the Atlas deployment story actually looks like in production.', href: '/thoughts/wpe-faustjs-atlas' },
   { cat: 'Frontend',     title: 'Why We Chose Zustand Over Redux for a Real-Time Automotive SaaS',         excerpt: 'Predictable state flow, surgical re-renders, real-time without complexity. Why MILES uses Zustand instead of Redux or React Query.', href: '/thoughts/zustand-miles' },
@@ -696,7 +684,7 @@ const About = () => (
               </li>
               <li className="flex items-baseline gap-3">
                 <span className="meta !text-[10px] w-16 flex-shrink-0">Building</span>
-                <span>MILES · CropAide · ProjectAire</span>
+                <span>MILES · ProjectAire</span>
               </li>
               <li className="flex items-baseline gap-3">
                 <span className="meta !text-[10px] w-16 flex-shrink-0">Location</span>

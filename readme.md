@@ -10,7 +10,7 @@ A personal portfolio and case study site built to reflect the same standards I h
 
 This isn't a template. Every page is hand-crafted to tell a specific story:
 
-- **Case studies** — deep-dives into real shipped work (California Closets, CropAide, MILES)
+- **Case studies** — deep-dives into real shipped work (California Closets, MILES)
 - **Thoughts** — technical posts on architecture decisions and patterns I've actually used
 - **AI Assistant** — a Gemini 2.5 Flash-Lite-powered chat interface that answers questions about my experience, streamed via a Cloudflare Worker to keep the API key server-side
 
@@ -92,7 +92,6 @@ src/
 │   └── FadeInSection.jsx
 └── pages/               # Case study & thought article pages
     ├── CaliforniaClosets.jsx
-    ├── CropAide.jsx
     ├── MILES.jsx
     └── ...
 
@@ -108,7 +107,6 @@ worker/
 | Project | Role | Stack |
 |---|---|---|
 | [California Closets](https://www.californiaclosets.com) | Technical Architect & Dev Lead | Next.js, React, TypeScript, GraphQL, Algolia |
-| [CropAide](https://cropaide.com) | Co-Founder, Lead Architect | Laravel 11, PHP 8.2, MySQL, Cloudflare, Stripe |
 | [MILES](https://miles.dealertransparency.com) | Co-Founder, Lead Developer | Laravel, React, Zustand, WebSockets |
 
 ---

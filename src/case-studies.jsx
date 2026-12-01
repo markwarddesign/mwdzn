@@ -178,19 +178,6 @@ const META = {
     metric: { k: '99.9%', v: 'production uptime' },
     live: 'https://miles.dealertransparency.com',
     stack: ['Laravel 12', 'React 18', 'TypeScript', 'Reverb', 'Zustand', 'MySQL', 'Laravel Cloud'],
-    next: 'cropaide',
-  },
-  cropaide: {
-    slug: 'cropaide',
-    name: 'CropAide',
-    tagline: 'Multi-tenant agricultural SaaS',
-    intro: "Modernizing agricultural field management with a multi-tenant platform that handles complex data ownership hierarchies (Growers, Advisors, Dealers) and a mobile-optimized experience for field operations.",
-    role: 'CTO & Principal Developer',
-    status: 'Public beta',
-    team: 'Solo',
-    metric: { k: '3', v: 'tenant role hierarchies' },
-    live: 'https://cropaide.com',
-    stack: ['Laravel 11', 'PHP 8.2', 'MySQL', 'Cloudflare', 'Stripe'],
     next: 'projectaire',
   },
   projectaire: {
@@ -424,95 +411,6 @@ function MilesBody() {
   );
 }
 
-function CropAideBody() {
-  return (
-    <>
-      <Section n="01" title="Executive summary">
-        <Lead>
-          CropAide is a multi-tenant SaaS platform designed to modernize agricultural field management.
-        </Lead>
-        <P>
-          As lead engineer I architected a system that handles complex data ownership hierarchies
-          (Growers vs. Advisors vs. Dealers) while delivering a mobile-optimized experience for
-          field operations. The project demonstrates a focus on data isolation, scalable media
-          handling, and developer tooling.
-        </P>
-      </Section>
-
-      <Section n="02" title="The challenge">
-        <P>Agricultural software faces unique constraints:</P>
-        <Bullets items={[
-          <><Strong>Complex hierarchies:</Strong> Data isn't owned by one user. An advisor needs access to multiple growers; a grower needs privacy from other growers.</>,
-          <><Strong>Field conditions:</Strong> Users are often in areas with poor connectivity, requiring a lightweight, responsive interface.</>,
-          <><Strong>Media heavy:</Strong> Field scouting requires high-res photos and videos of crops, which can quickly bloat server storage and bandwidth.</>,
-        ]} />
-      </Section>
-
-      <Section n="03" title="Architectural decisions">
-        <Decision
-          title="A. Granular policy-based authorization"
-          problem="Standard RBAC wasn't enough. An advisor has high-level permissions but only for their specific assigned growers."
-          solution={
-            <>
-              Laravel Policies enforcing row-level security:
-              <ul className="mt-2 space-y-1.5 list-none pl-0">
-                <li className="flex items-start gap-2"><Check size={14} className="text-ink-quiet flex-shrink-0 mt-1.5" /><span>Growers can only edit data they created (<Code>created_by</Code> checks).</span></li>
-                <li className="flex items-start gap-2"><Check size={14} className="text-ink-quiet flex-shrink-0 mt-1.5" /><span>Advisors inherit permission over assigned growers via a pivot-table check.</span></li>
-              </ul>
-            </>
-          }
-          impact="Strict data privacy, no tenant leakage in a multi-user environment."
-        />
-        <Decision
-          title="B. Decoupled media infrastructure (Cloudflare)"
-          problem="Storing field inspection photos on the app server would inevitably lead to scaling issues and slow backups."
-          solution="Integrated Cloudflare Images and Stream for all user-generated content."
-          impact="Offloaded 100% of media bandwidth from core servers, improved load times for mobile users via Cloudflare's CDN, reduced long-term storage costs."
-        />
-        <Decision
-          title="C. Developer experience"
-          problem="A senior lead doesn't just write code — they build environments where the team can move fast."
-          solution={<>Custom CLI tools: <Code>create_test_growers.sh</Code> and <Code>create_test_relationships.sh</Code> instantly spin up complex multi-role user scenarios for QA. Raw SQL debug scripts let the team verify complex many-to-many relationships in seconds.</>}
-        />
-      </Section>
-
-      <Section n="04" title="Stack">
-        <StackTable rows={[
-          { component: 'Backend',  choice: 'Laravel 11',     rationale: 'Stable ecosystem, strict typing support in PHP 8.2+, robust queue system.' },
-          { component: 'Database', choice: 'MySQL 8',        rationale: 'Reliable relational integrity for User → Grower → Field relationships.' },
-          { component: 'Media',    choice: 'Cloudflare',     rationale: 'Enterprise-grade delivery for video and images without managing S3 buckets manually.' },
-          { component: 'Billing',  choice: 'Stripe Cashier', rationale: 'Subscription management for the recurring SaaS revenue model.' },
-        ]} />
-      </Section>
-
-      <Section n="05" title="The field-visit engine">
-        <P>
-          The core of the application is the <Code>FieldVisitsController</Code>, designed as the
-          source of truth for crop health.
-        </P>
-        <Bullets items={[
-          <><Strong>GPS integration:</Strong> Automatically captures coordinates to map visits to specific field boundaries.</>,
-          <><Strong>Polymorphic associations:</Strong> Notes and photos attach to Fields, Crops, or Machinery via polymorphic relationships — less schema redundancy.</>,
-        ]} />
-      </Section>
-
-      <Section n="06" title="Results">
-        <Stats items={[
-          { k: '✓',    v: 'beta launched with Stripe billing' },
-          { k: '∞',    v: 'horizontal media scaling' },
-          { k: '100%', v: 'tenant isolation enforced' },
-        ]} />
-        <Quote attribution="Mark Ward · CTO & Principal Developer, CropAide">
-          Building CropAide wasn't just about CRUD operations. It was about mapping real-world
-          agricultural relationships into a secure digital schema, and ensuring that as the database
-          grows to millions of records, the permission checks remain fast and the media delivery
-          remains instant.
-        </Quote>
-      </Section>
-    </>
-  );
-}
-
 function ProjectAireBody() {
   return (
     <>
@@ -600,7 +498,6 @@ function ProjectAireBody() {
 const BODY_BY_SLUG = {
   'california-closets': CaliforniaClosetsBody,
   miles: MilesBody,
-  cropaide: CropAideBody,
   projectaire: ProjectAireBody,
 };
 

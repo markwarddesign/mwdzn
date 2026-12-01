@@ -6,7 +6,7 @@ const SYSTEM_PROMPT = buildSystemPrompt();
 
 const SUGGESTED = [
   'What are Mark\'s strongest skills?',
-  'Tell me about CropAide',
+  'Tell me about MILES',
   'How does he handle multi-tenant auth?',
   'What leadership experience does he have?',
 ];
