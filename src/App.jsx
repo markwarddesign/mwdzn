@@ -573,7 +573,7 @@ const Work = () => (
         <div>
           <div className="meta mb-2">Section 01 — Work</div>
           <h2 className="font-display font-semibold tracking-tighter2 text-ink text-[clamp(2rem,3.6vw,3rem)] leading-[1.02]">
-            Four shipped products
+            Shipped products
           </h2>
         </div>
         <p className="hidden md:block text-[14px] text-ink-quiet measure-tight">
